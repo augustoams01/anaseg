@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+
+@theme {
+    --color-anaseg-blue: #0056b3;
+    --color-anaseg-gold: #e39a26;
+    --color-anaseg-green: #0aa04a;
+    --font-sans: Figtree, ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #ffffff;
+}
